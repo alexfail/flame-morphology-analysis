@@ -1,0 +1,6 @@
+{
+    "calibration": {
+        "dish_diameter_mm": 70.0,
+        "_comment_dish_diameter": "Dish diameter in millimeters. Used to convert pixel distances to physical dimensions."
+    }
+}
